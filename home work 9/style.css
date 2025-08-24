@@ -1,0 +1,30 @@
+   *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+img{
+    vertical-align: middle;
+    max-width: 100%;
+}
+.box{
+  gap: 20px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+.boxy{
+    transition: 0.4s;
+    padding: 30px;
+    height: 300px;
+    width: 400px;
+    border: 2px solid blue;
+}
+.boxy:hover{
+    box-shadow: 3px 3px 3px 3px grey;
+    color: white;
+    background-color: blue;
+}
+.a{
+    color: rgb(0, 123, 255);
+    text-decoration: none;
+}

@@ -1,0 +1,55 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.biggest{
+    padding: 20px;
+}
+.word{
+    font-weight: bold;
+    color: red;
+    font-size: 17px;
+}
+.word2{
+    font-weight: bold;
+    color: green;
+    font-size: 17px;
+}
+.shown{
+    display: block;
+}
+.btn{
+ color: white;
+ background-color: rgb(0, 89, 255);
+ border: none;
+ width: 100px;
+ height: 40px;
+ border-radius: 10px;
+}
+.input{
+    font-size: 20px;
+    border-radius: 10px;
+    padding: 5px;
+}
+.hide{
+    display: none;
+}
+.boxy{
+    width: 250px;
+    border: 2px solid black;
+}
+.font{
+    font-size: 20px;
+}
+.p{
+color: rgb(155, 153, 153);
+}
+.secret{
+    display: none;
+    padding: 50px;
+    column-gap: 20px;
+}
+.shown2{
+    display: flex;
+}
